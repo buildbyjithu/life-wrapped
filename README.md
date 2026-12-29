@@ -35,7 +35,7 @@ Capture your lessons, ambitions, and promises for the year ahead.
 
 1. Open your favorite AI assistant.
 2. Ideally, use the AI agent you've interacted with throughout the year.
-3. Copy the prompt from [`prompts/2026-life-wrapped.md`](prompts/2026-life-wrapped.md).
+3. Copy the prompt from [`2026-life-wrapped.md`](2026-life-wrapped.md).
 4. Paste it into your AI conversation.
 5. Let your AI review your year and generate your personal LifeWrapped report.
 6. Reflect on the insights and turn them into goals for the new year.
